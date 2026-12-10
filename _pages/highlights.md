@@ -22,10 +22,14 @@ Academic
 ======
 
 - B.E. Electrical and Computer Engineering, AUB (expected May 2027), double track in **Control & Robotics** and **Artificial Intelligence**.
-- Courses that shaped my direction: EECE 798K Data-Driven Modeling in Science and Engineering ([project](/portfolio/vindy-smpc/)), EECE 669 ([project](/portfolio/ups-feedback-linearization/)), EECE 482 Applied RF Engineering ([project](/portfolio/rf-smarty/)).
+- Courses that shaped my direction:
 
-{: .notice--warning}
-**Please confirm or extend** the course list (e.g. control systems, robotics, estimation courses), and add the Dean's Honor List or scholarships if applicable.
+| Area | Courses |
+|---|---|
+| Control | EECE 669 Nonlinear Control ([project](/portfolio/ups-feedback-linearization/)) · EECE 660 MIMO Control |
+| Robotics | EECE 661 Robotics Modelling and Control · EECE 698 Autonomous Mobile Robotics |
+| Data-driven modeling | EECE 798K Data-Driven Modeling in Science and Engineering ([project](/portfolio/vindy-smpc/)) |
+| Sensing and RF | EECE 461 Instrumentation · EECE 486 Transceiver Design and Architecture · EECE 482 Applied RF Engineering ([project](/portfolio/rf-smarty/)) |
 
 Community
 ======

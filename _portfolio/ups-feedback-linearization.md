@@ -5,7 +5,7 @@ excerpt: "MIMO feedback linearization in the d–q frame to decouple and regulat
 collection: portfolio
 ---
 
-**EECE 669, AUB · May 2025 · Team:** Malak Ammar, Amjad Khaddaj · **Supervisor:** Dr. Dany Abou Jaoude
+**EECE 669 (Nonlinear Control), AUB · May 2025 · Team:** Malak Ammar, Amjad Khaddaj · **Supervisor:** Dr. Dany Abou Jaoude
 
 Problem
 ======
