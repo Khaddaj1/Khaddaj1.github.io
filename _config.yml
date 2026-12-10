@@ -23,7 +23,7 @@ repository               : "Khaddaj1/Khaddaj1.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "amjad.png"
   name             : "Amjad Khaddaj"
   pronouns         : # example: "she/her"  
   bio              : "Electrical & Computer Engineering, AUB. Control, robotics and data-driven modeling."
