@@ -1,14 +1,24 @@
 ---
 layout: archive
-title: "Portfolio"
+title: "Projects"
 permalink: /portfolio/
 author_profile: true
 ---
 
 {% include base_path %}
 
+<p>Each project page has the problem, my contribution, the approach, results with figures, and a short reflection. They are ordered by relevance to my current direction.</p>
 
-{% for post in site.portfolio %}
+{% assign items = site.portfolio | sort: "order" %}
+{% for post in items %}
   {% include archive-single.html %}
 {% endfor %}
 
+<h2>Other work</h2>
+<p>Smaller or earlier projects without a full write-up yet.</p>
+<ul>
+  <li><strong>Cobot drink preparation (Dobot, Lua):</strong> programmed a Dobot collaborative serial manipulator to scoop powdered drink mix, pour hot water and stir, as one automated motion sequence. <em>(Robotics course project; no code or media archived.)</em></li>
+  <li><strong>Autonomous wheeled robot:</strong> custom chassis, Raspberry Pi 5 and LiDAR, running SLAM and Nav2.</li>
+  <li><strong>AGV trajectory tracking:</strong> LQG controller for a kinematic-bicycle AGV, designed in MATLAB and deployed on hardware via ROS.</li>
+  <li><strong>State estimation:</strong> hybrid model-based / data-driven estimator with Kalman filtering and multi-sensor fusion.</li>
+</ul>
