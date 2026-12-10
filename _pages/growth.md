@@ -29,6 +29,6 @@ Working with others
 Where I am going
 ======
 
-I want to pursue graduate study in control, focused on **uncertainty-aware and data-driven control for vehicles and legged robots**: identifying models with honest uncertainty and using it in predictive control and safety filters. Before that, I want industry experience in robotics and mechatronics, putting this work on real hardware.
+I want to build my career in **robotics, mechatronics and automation engineering**, working where control meets real hardware: robot software stacks, motion control, estimation, and controllers that stay safe when the model is imperfect. The next step is an engineering role where I can take this work from simulation to deployed systems.
 
-*Prompt: name the kind of programs or labs you are aiming for, and one concrete skill you are building next (e.g. PLC proficiency, embedded deployment, a specific MPC toolchain).*
+*Prompt: name the kind of roles or teams you are aiming for, and one concrete skill you are building next (e.g. PLC proficiency, embedded deployment, a specific MPC toolchain).*

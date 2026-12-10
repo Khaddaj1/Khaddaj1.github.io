@@ -31,9 +31,9 @@ My projects look different on the surface: an RF front end, a UPS inverter, a ca
 {: .notice--warning}
 **Draft: edit the right-hand column in your own words.** These one-line lessons summarize the reflections on each project page.
 
-Where I am heading
+What I am looking for
 ======
 
-I plan to pursue graduate study in control, with a focus on **uncertainty-aware and data-driven control for vehicles and legged robots**: identifying models with honest uncertainty, and using that uncertainty in predictive control and safety filters. In the near term I am looking for robotics and mechatronics internships where I can put this work on real hardware.
+I am looking for **robotics, mechatronics and automation engineering roles** where control meets real hardware: integrating and tuning robot software stacks (ROS 2, navigation, manipulation), designing controllers and estimators that hold up when the model is imperfect, and taking them from simulation to deployment.
 
 Contact: [Amjad1kh.ak@gmail.com](mailto:Amjad1kh.ak@gmail.com) · [LinkedIn](https://www.linkedin.com/in/amjad-khaddaj) · [GitHub](https://github.com/Khaddaj1)

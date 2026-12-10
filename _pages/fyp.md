@@ -141,6 +141,6 @@ Transfer
 {: .notice--warning}
 **Draft reflection: edit.**
 
-This project is where my control and estimation work meets a full robot stack. What I expect to carry forward to graduate research and to industry: designing for a model that is known to be wrong (here, the BIM; in my research, an identified vehicle model), measuring against a baseline before claiming an improvement, and integrating with teammates whose design decisions constrain mine.
+This project is where my control and estimation work meets a full robot stack. What I expect to carry forward into engineering work: designing for a model that is known to be wrong (here, the BIM; in my research, an identified vehicle model), measuring against a baseline before claiming an improvement, and integrating with teammates whose design decisions constrain mine.
 
 *AI use: as declared in our presentation, the team used Claude and ChatGPT for brainstorming, formatting reports and presentations, and debugging code.*
