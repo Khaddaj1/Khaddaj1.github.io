@@ -33,7 +33,8 @@ Selected projects
 * VINDy-C and stochastic MPC for vehicle dynamics (EECE 798K)
 * Feedback linearization of a three-phase UPS inverter (EECE 669)
 * Microstrip RF network and balanced amplifier (EECE 482)
-* Cobot drink preparation (Dobot, Lua); autonomous wheeled robot (RPi 5, LiDAR, SLAM, Nav2); AGV trajectory tracking (LQG, ROS); hybrid state estimation (Kalman filtering, sensor fusion)
+* RoboBAR (Mar – May 2025): 6-DOF CR-series Dobot programmed in DobotStudio for autonomous drink preparation (scoop, pour hot water, stir); multi-node ROS 2 red-object detection and navigation on a Unitree Go1
+* Autonomous wheeled robot (RPi 5, LiDAR, SLAM, Nav2); AGV trajectory tracking (LQG, ROS); hybrid state estimation (Kalman filtering, sensor fusion)
 
 Skills
 ======

@@ -17,7 +17,12 @@ author_profile: true
 <h2>Other work</h2>
 <p>Smaller or earlier projects without a full write-up yet.</p>
 <ul>
-  <li><strong>Cobot drink preparation (Dobot, Lua):</strong> programmed a Dobot collaborative serial manipulator to scoop powdered drink mix, pour hot water and stir, as one automated motion sequence. <em>(Robotics course project; no code or media archived.)</em></li>
+  <li><strong>RoboBAR: cobot drink preparation + quadruped navigation (Mar – May 2025):</strong>
+    <ul>
+      <li>Programmed a 6-DOF CR-series Dobot collaborative arm to prepare a drink autonomously: scoop powdered drink mix, pour hot water and stir. I designed the point-to-point motion sequences and integrated the gripper operations in DobotStudio.</li>
+      <li>Developed a multi-node ROS 2 system for a Unitree Go1 that detects a red object from multiple cameras and generates motion commands to navigate to it in real time.</li>
+    </ul>
+    <em>(Course project; no code or media archived.)</em></li>
   <li><strong>Autonomous wheeled robot:</strong> custom chassis, Raspberry Pi 5 and LiDAR, running SLAM and Nav2.</li>
   <li><strong>AGV trajectory tracking:</strong> LQG controller for a kinematic-bicycle AGV, designed in MATLAB and deployed on hardware via ROS.</li>
   <li><strong>State estimation:</strong> hybrid model-based / data-driven estimator with Kalman filtering and multi-sensor fusion.</li>
