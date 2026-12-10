@@ -14,11 +14,4 @@ What I did
 - Generated **terrain-adapted Bézier foot trajectories** by transforming nominal swing trajectories with rotation matrices aligned to the terrain, and **validated them on hardware**.
 - Currently exploring **MPC and reinforcement learning for dynamic motions** (e.g. a backflip) and sensor-based adaptive navigation.
 
-{: .notice--info}
-**Evidence to add:** this is one of your strongest hands-on projects, but there is no material for it yet. A short hardware video (GIF or YouTube embed), a plot of tracking error, or a figure of the terrain-adapted trajectories would make this page as strong as the others. Put files in `images/quadruped/`.
 
-Reflection
-======
-
-{: .notice--warning}
-**Draft: write this from your own experience.** Prompts: what broke when moving from simulation to hardware? What did you change in the controller or trajectories because of it? How does this experience feed into your FYP on the Go2?

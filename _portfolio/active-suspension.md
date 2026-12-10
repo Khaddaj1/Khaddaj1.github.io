@@ -41,18 +41,13 @@ Results
 
 The recovery architecture relies only on measurable or estimable states, needs no road sensing, and generalizes to all four corners.
 
-Supporting material: research report, February 2026. <!-- Upload to /files/ and link if your supervisor agrees -->
 
 **Ongoing:** a fault-tolerant control architecture for wheel bounce and airborne recovery on uneven, slippery terrain, and deployment of the controller on an embedded ECU over CAN with HIL/SIL testing following ISO 26262 practices.
 
-{: .notice--warning}
-**Please confirm:** the "Ongoing" line comes from your CV. Add a result or figure from the fault-tolerant allocator work if it can be shared.
 
 Reflection
 ======
 
-{: .notice--warning}
-**Draft reflection: edit in your own words.**
 
 - **The LQR answers the wrong question when a wheel is in the air.** Linear optimal control assumes every actuator always acts. Seeing the tire force cross zero in simulation turned the problem from tuning weights into detecting a change in the system's structure and responding to it.
 - **Estimate what you cannot measure.** Road profile sensors are rarely available, so the design had to work from quantities a real car has. That constraint shaped the whole recovery scheme.

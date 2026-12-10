@@ -46,8 +46,6 @@ The three mechanical engineers own the arm: mechanism design, dynamics and servo
 - built and evaluated a **memory layer for temporary obstacles** across missions (below);
 - implemented the target loop: read a target from the IFC file, choose a viewpoint, navigate, capture, and log the result to the element's GlobalId.
 
-{: .notice--warning}
-**Draft, please confirm:** the split of work above is taken from the team slide ("localization, ROS 2, VLM"). Adjust anything that a teammate did, and add anything I missed.
 
 System and approach
 ======
@@ -100,23 +98,18 @@ Evidence
 ![IFC properties of an inspection target](/images/fyp/ifc-target.png){: style="max-width:260px"}
 *Target properties read from the IFC (class, GlobalId, mounting height, etc.).*
 
-Supporting material: first-semester proposal presentation (MECH 501, 2 Dec 2026). <!-- Add a link once the deck/report is uploaded to /files/ -->
 
 Challenges and what changed
 ======
 
-{: .notice--warning}
-**Draft reflection: rewrite in your own words.** These are suggestions based on the slides; keep only what is true for you.
 
-- **The site is not the model.** My first instinct was to treat the BIM as the map. Comparing localization options showed why that fails: a construction site differs from its BIM by definition. That pushed me toward a method that *rejects* BIM matches that do not fit, and later toward the obstacle-memory layer.
+- **The site is not the model.** Treating the BIM as the map fails, because a construction site differs from its BIM by definition; comparing localization options made that concrete. That pushed me toward a method that *rejects* BIM matches that do not fit, and later toward the obstacle-memory layer.
 - **A suggestion that became the main result.** The memory layer started as my advisor's suggestion. Turning it into something measurable meant defining what the robot should remember, for how long, and when to forget, and then comparing against a no-memory baseline instead of just showing that it "works".
 - **Being honest about what is measured.** The 3 mm figure is for a standing robot in simulation; it says nothing yet about walking drift. Writing the testing plan forced me to separate what we have shown from what we still need to show.
 
 Connections
 ======
 
-{: .notice--warning}
-**Draft reflection: edit.**
 
 - **Estimation coursework and research** (EKF/UKF, particle filters, sensor fusion) is what let me read SLAM papers critically: LIO-BIM is a factor-graph estimator, and choosing it was an estimation decision, not just a software one.
 - **Control background:** Nav2's local planner sends velocity commands to the Go2's own locomotion controller, so I had to understand where our authority ends and the robot's begins, the same layered view I use in my suspension and MPC work.
@@ -138,8 +131,6 @@ Schedule: buy and print parts, assemble and bench-test the arm, ROS 2 control of
 Transfer
 ======
 
-{: .notice--warning}
-**Draft reflection: edit.**
 
 This project is where my control and estimation work meets a full robot stack. What I expect to carry forward into engineering work: designing for a model that is known to be wrong (here, the BIM; in my research, an identified vehicle model), measuring against a baseline before claiming an improvement, and integrating with teammates whose design decisions constrain mine.
 

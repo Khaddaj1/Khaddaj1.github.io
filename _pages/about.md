@@ -28,8 +28,6 @@ My projects look different on the surface: an RF front end, a UPS inverter, a ca
 | Spring 2026 | [VINDy-C: uncertainty-aware vehicle models for stochastic MPC](/portfolio/vindy-smpc/) | How you pool data decides what your uncertainty means. |
 | 2026–27 | [FYP: quadruped inspection robot](/fyp/) | Integrating localization, navigation and a building model on one robot, with a team. |
 
-{: .notice--warning}
-**Draft: edit the right-hand column in your own words.** These one-line lessons summarize the reflections on each project page.
 
 What I am looking for
 ======

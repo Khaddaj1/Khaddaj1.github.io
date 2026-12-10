@@ -61,16 +61,11 @@ Lateral tracking error drops by more than 95% at both speeds, at essentially unc
 ![Rollout vx](/images/vindy/rollout-vx.png){: style="width:32.5%"} ![Rollout vy](/images/vindy/rollout-vy.png){: style="width:32.5%"} ![Rollout yaw rate](/images/vindy/rollout-omega.png){: style="width:32.5%"}
 *Learned 5–95% band (orange) vs the true uncertain model (blue) and the logged trajectory (black).*
 
-Supporting material: final report and presentation (EECE 798K, May 2026). <!-- Upload the report PDF to /files/ and link it here, e.g. [Report (PDF)](/files/EECE798K_Final_Report.pdf) -->
 
-{: .notice--warning}
-**Please confirm:** your split of the work with Malak, and whether you want the report PDF public. The repository link can go here once the code is on GitHub.
 
 Reflection
 ======
 
-{: .notice--warning}
-**Draft reflection: edit in your own words.**
 
 - **The most important result came from a failure.** The pooled model looked fine on longitudinal dynamics and failed on lateral and yaw. The tempting fix was a richer library. The actual problem was the formulation: pooling trajectories from different vehicles mixes between-vehicle variation with noise, so the "uncertainty" it reports is wrong, and an MPC that tightens constraints with it would be wrong too. Switching to a hierarchical, per-trajectory formulation fixed the fit *and* made the uncertainty mean something.
 - **Uncertainty is only as good as the excitation.** The rear tire's wide band is not a modeling bug; it is the data telling us rear slip was barely excited. I now design data generation with identifiability in mind (sign-balanced steering, chirps, torque pulses) instead of driving clean laps.

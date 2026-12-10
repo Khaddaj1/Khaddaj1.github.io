@@ -30,13 +30,9 @@ Results
 ![Output voltage, linear load](/images/ups/linear-load.png){: style="width:49%"} ![Output voltage, nonlinear load](/images/ups/nonlinear-load.png){: style="width:49%"}
 *Output voltage vs reference. Left: linear load, which settles cleanly onto the reference. Right: nonlinear load, which tracks the reference with visible ripple from the load's harmonic currents.*
 
-{: .notice--warning}
-**Please add:** the THD numbers if you computed them, and your part of the work vs Malak's.
 
 Reflection
 ======
 
-{: .notice--warning}
-**Draft reflection: edit in your own words.**
 
-Feedback linearization is exact only when the model is. The linear-load result looks ideal; the nonlinear load shows the price of cancelling dynamics you only approximately know. This was my first concrete encounter with the question that now drives my research: what happens to a model-based controller when the model is wrong, and how should the controller know?
+Feedback linearization is exact only when the model is. The linear-load result looks ideal; the nonlinear load shows the price of cancelling dynamics you only approximately know. It is the same question that drives my later work: what happens to a model-based controller when the model is wrong, and how should the controller know?

@@ -15,8 +15,6 @@ Competitions
 - **3rd place, "Build it Weekend" Robotics Competition (2024)**
 - **NXP Cup participant**
 
-{: .notice--warning}
-**Add one line each:** what you built, your role, and what it taught you. The rubric rewards explaining *why* a highlight mattered, not just listing it.
 
 Academic
 ======
