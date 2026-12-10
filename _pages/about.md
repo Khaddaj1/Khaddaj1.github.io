@@ -16,7 +16,7 @@ Since January 2024 I have been a research assistant in the ECE department with D
 How my work connects
 ======
 
-My projects look different on the surface: an RF front end, a UPS inverter, a car suspension, a learned vehicle model, a walking robot. They share one question: **what does the controller need to know about the system, and what happens when that knowledge is wrong?**
+My projects look different on the surface: an RF front end, a UPS inverter, a car suspension, a learned vehicle model, a walking robot. Underneath, they follow the same two steps: **build a model of the system, then optimize a design or a decision against it.** In RF design that meant optimizing microstrip geometry in ADS against S-parameter specifications. In control it means LQR, model predictive control and constrained allocation. In data-driven modeling it means fitting the model itself by optimization (sparse regression, variational inference). The question that decides whether any of it survives contact with reality is the one I keep returning to: **how good is the model, and what happens when it is wrong?**
 
 | When | Work | What it taught me about that question |
 |---|---|---|
