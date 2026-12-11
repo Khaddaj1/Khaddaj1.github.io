@@ -1,6 +1,6 @@
 ---
 permalink: /fyp/
-title: "Final Year Project: Quadruped Mobile Manipulator for Visual Inspection"
+title: "Quadruped Mobile Manipulator for Construction Inspection"
 author_profile: true
 toc: true
 toc_label: "On this page"
@@ -8,10 +8,13 @@ toc_label: "On this page"
 
 ![Camera arm mounted on the Unitree Go2](/images/fyp/arm-on-go2.png){: .align-right style="width:260px"}
 
-**MECH 501, Dept. of Mechanical Engineering, AUB · Sept 2026 – May 2027 (two-semester project)**<br>
+**Final Year Project** · MECH 501, Dept. of Mechanical Engineering, AUB · Sept 2026 – May 2027<br>
 **Team:** Farid Bolbol, Houssam Assaad, Mohamed Mahdi Tarhini (Mechanical Eng.), Amjad Khaddaj (Electrical & Computer Eng.)<br>
 **Advisor:** Dr. Hussein Hussein<br>
 **Status:** first semester complete (proposal presented 2 December 2026); build, integration and testing in spring 2027.
+
+**Key results so far (simulation):** pose error **≤ 3 mm** standing · obstacle memory cut distance walked by **67 %** and replans from **5.3 to 0** · camera arm at **2.38 kg** and **≈ $250** against a 6 kg / $1,500 budget.
+{: .notice--primary}
 
 Overview
 ======
@@ -99,23 +102,14 @@ Evidence
 *Target properties read from the IFC (class, GlobalId, mounting height, etc.).*
 
 
-Challenges and what changed
+Engineering takeaways
 ======
 
+- **Design for the model being wrong.** A construction site differs from its BIM by definition, so the localizer must reject BIM matches that don't fit, and the map must remember obstacles the BIM doesn't know about.
+- **Measure against a baseline.** The obstacle-memory layer is judged by distance walked and replans against a no-memory run, not by "it works".
+- **Agree on interfaces early.** With three mechanical engineers on the arm, camera pose, mounting and power were fixed up front. The servos' 74 W stall power exceeds the Go2 port's 36 W (12 V, 3 A), so the arm carries its own 3S LiPo.
 
-- **The site is not the model.** Treating the BIM as the map fails, because a construction site differs from its BIM by definition; comparing localization options made that concrete. That pushed me toward a method that *rejects* BIM matches that do not fit, and later toward the obstacle-memory layer.
-- **A suggestion that became the main result.** The memory layer started as my advisor's suggestion. Turning it into something measurable meant defining what the robot should remember, for how long, and when to forget, and then comparing against a no-memory baseline instead of just showing that it "works".
-- **Being honest about what is measured.** The 3 mm figure is for a standing robot in simulation; it says nothing yet about walking drift. Writing the testing plan forced me to separate what we have shown from what we still need to show.
-
-Connections
-======
-
-
-- **Estimation coursework and research** (EKF/UKF, particle filters, sensor fusion) is what let me read SLAM papers critically: LIO-BIM is a factor-graph estimator, and choosing it was an estimation decision, not just a software one.
-- **Control background:** Nav2's local planner sends velocity commands to the Go2's own locomotion controller, so I had to understand where our authority ends and the robot's begins, the same layered view I use in my suspension and MPC work.
-- **Working across disciplines:** three mechanical engineers and one electrical engineer meant agreeing on interfaces early (camera pose, mounting, power budget). For example, the servos' 74 W stall power against the Go2 port's 36 W (12 V, 3 A) is why the arm carries its own 3S LiPo.
-
-Plan for next semester
+Next steps (spring 2027)
 ======
 
 | Test | Metric | Target |
@@ -127,11 +121,5 @@ Plan for next semester
 | Coverage (with arm) | views vs body camera | benchmarks above |
 
 Schedule: buy and print parts, assemble and bench-test the arm, ROS 2 control of the arm, VLM + BIM module, then benchmarks, final report and demo (Jan–May 2027). Budget ≈ $250 against a $1,500 limit.
-
-Transfer
-======
-
-
-This project is where my control and estimation work meets a full robot stack. What I expect to carry forward into engineering work: designing for a model that is known to be wrong (here, the BIM; in my research, an identified vehicle model), measuring against a baseline before claiming an improvement, and integrating with teammates whose design decisions constrain mine.
 
 *AI use: as declared in our presentation, the team used Claude and ChatGPT for brainstorming, formatting reports and presentations, and debugging code.*

@@ -1,20 +1,18 @@
 # Header menu, left to right. Reorder or rename freely; each url must match a page's permalink.
+# The Growth page (/growth/) still exists but is not in the menu.
 
 main:
   - title: "FYP"
     url: /fyp/
 
-  - title: "Internship"
-    url: /internship/
-
   - title: "Projects"
     url: /portfolio/
 
+  - title: "Internship"
+    url: /internship/
+
   - title: "Highlights"
     url: /highlights/
-
-  - title: "Growth"
-    url: /growth/
 
   - title: "CV"
     url: /cv/

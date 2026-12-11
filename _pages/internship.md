@@ -14,15 +14,7 @@ What I worked on
 - Built a **randomized-terrain maze generator in Unity 6** for testing navigation in varied environments.
 
 
-What it taught me
+Takeaway
 ======
 
-
-- **Simulation is an engineering product.** A digital twin is only useful if its physics, sensor models and randomization are close enough to reality for the purpose it serves.
-- **Randomization is a design choice.** Domain randomization only helps if you randomize what actually varies in the real deployment.
-
-How it connects
-======
-
-
-The internship sits between my research and my FYP. In my vehicle-dynamics research, every learned model comes from simulated data, so the quality of that simulator bounds the quality of the model. In the FYP, the entire inspection pipeline is first validated in a Gazebo world generated from a building model. Both depend on the same lesson: know what your simulator does and does not represent before you trust results from it.
+A simulator is only as useful as what it represents: physics, sensor models and randomization ranges have to match the deployment, which is the same constraint behind the simulated data in my vehicle-dynamics research and the Gazebo validation in my FYP.

@@ -34,8 +34,8 @@ Results
 *Balanced amplifier. Across 1.9–2.1 GHz (10% around 2 GHz) the simulated gain is about 12–12.5 dB, with input and output reflection below −10 dB.*
 
 
-Reflection
+Takeaways
 ======
 
-
-RF design made trade-offs visible in a way control rarely does: every requirement is a curve, and improving one, such as filter selectivity, visibly costs another, such as insertion loss. ADS optimization helped only once the topology was right; when it wasn't, no amount of optimization met the spec. The balanced amplifier was also a clean example of designing *around* an imperfection instead of eliminating it: the hybrids don't make each stage better matched, they make the mismatches cancel.
+- **Optimization only helps once the topology is right.** ADS tuning cannot rescue a wrong architecture.
+- **Design around imperfections.** The balanced amplifier's hybrids don't improve each stage's match; they make the mismatches cancel.
