@@ -5,7 +5,7 @@ excerpt: "Research on model-based gait and trajectory-tracking control for a qua
 collection: portfolio
 ---
 
-**Research assistant, Dept. of ECE, AUB · January 2024 – present · Supervisors:** Dr. Naseem Daher, Dr. Joseph Bakarji, Dr. Hussein Hussein
+**Research project, Dept. of ECE, AUB · January 2024 – present · Supervisors:** Dr. Naseem Daher, Dr. Joseph Bakarji, Dr. Hussein Hussein
 
 What I did
 ======

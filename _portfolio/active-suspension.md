@@ -7,7 +7,7 @@ toc: true
 toc_label: "Deep dive"
 ---
 
-**Research assistant (VIPP), Dept. of ECE, AUB · Supervisor: Dr. Naseem Daher · Report: February 2026; work ongoing**
+**Research project (VIPP), Dept. of ECE, AUB · Supervisor: Dr. Naseem Daher · Report: February 2026; work ongoing**
 
 **In short:** a 14-state MIMO LQR stabilizes heave, pitch and roll on stochastic rough roads; when a wheel unloads, a road-sensor-free tire-force estimate triggers a smoothly blended recovery law on that corner while the other three actuators keep the body stable. The tire force stays mostly positive (in contact) through harsh bumps and potholes at 80 km/h.
 {: .notice--primary}

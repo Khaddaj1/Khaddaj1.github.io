@@ -7,7 +7,7 @@ author_profile: true
 Research
 ======
 
-- **Research assistant, Dept. of ECE, AUB (Jan 2024 – present)** with Dr. Naseem Daher, Dr. Joseph Bakarji and Dr. Hussein Hussein. Three threads: [quadruped locomotion](/portfolio/quadruped-locomotion/), [terrain-adaptive active suspension](/portfolio/active-suspension/), and [uncertainty-aware control from identified models](/portfolio/vindy-smpc/), a stochastic MPC on data-identified probabilistic models (Z-SINDy, VINDy), benchmarked against safe reinforcement learning in Project Chrono under randomized mass, tire friction and disturbances.
+- **Research projects, Dept. of ECE, AUB (Jan 2024 – present)** with Dr. Naseem Daher, Dr. Joseph Bakarji and Dr. Hussein Hussein. Three threads: [quadruped locomotion](/portfolio/quadruped-locomotion/), [terrain-adaptive active suspension](/portfolio/active-suspension/), and [uncertainty-aware control from identified models](/portfolio/vindy-smpc/), a stochastic MPC on data-identified probabilistic models (Z-SINDy, VINDy), benchmarked against safe reinforcement learning in Project Chrono under randomized mass, tire friction and disturbances.
 
 Competitions
 ======

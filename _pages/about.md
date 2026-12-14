@@ -29,7 +29,7 @@ feature_row:
     btn_class: "btn--primary"
 ---
 
-Final-year Electrical and Computer Engineering student at the American University of Beirut (expected May 2027), double track in **Control & Robotics** and **Artificial Intelligence**, and research assistant in the ECE department since January 2024. I build models of physical systems, design controllers and estimators against them, and make sure they still work when the model is wrong.
+Final-year Electrical and Computer Engineering student at the American University of Beirut (expected May 2027), double track in **Control & Robotics** and **Artificial Intelligence**, working on research projects in the ECE department since January 2024. I build models of physical systems, design controllers and estimators against them, and make sure they still work when the model is wrong.
 
 [Download CV (PDF)](/files/Amjad_Khaddaj_CV.pdf){: .btn .btn--primary} [All projects](/portfolio/){: .btn .btn--inverse}
 

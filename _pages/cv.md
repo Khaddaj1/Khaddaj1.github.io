@@ -22,7 +22,7 @@ Robotics and automation experience
   * Localization (LIO-BIM), ROS 2 and Nav2 integration, and VLM-based verification for a Unitree Go2 inspection pipeline
 * **Simulation Engineer Intern**, inmind.ai, Jul – Aug 2025 ([details](/internship/))
   * Warehouse digital twin in NVIDIA Isaac Sim; randomized synthetic data via Isaac Sim SDG; randomized-terrain maze generator in Unity 6
-* **Research Assistant**, Dept. of ECE, AUB, Jan 2024 – present
+* **Research Projects**, Dept. of ECE, AUB, Jan 2024 – present
   * Supervisors: Dr. Naseem Daher, Dr. Joseph Bakarji, Dr. Hussein Hussein
   * Quadruped locomotion in complex environments ([details](/portfolio/quadruped-locomotion/))
   * Active suspension: fault tolerance and terrain adaptability ([details](/portfolio/active-suspension/))
