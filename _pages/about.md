@@ -9,7 +9,7 @@ feature_row:
   - image_path: teasers/fyp.jpg
     alt: "RViz view of the quadruped navigating in the building-model frame"
     title: "Quadruped inspection robot (FYP)"
-    excerpt: "LIO-BIM localization and Nav2 on a Unitree Go2, driven by the building model. **≤ 3 mm** standing pose error; obstacle memory cut distance walked by **67 %** and replans from **5.3 to 0**."
+    excerpt: "Inspection pipeline for a Unitree Go2 with a camera arm: LIO-BIM localization and Nav2 driven by the building model. A memory of site objects cut distance walked by **67 %** and replans from **5.3 to 0**."
     url: "/fyp/"
     btn_label: "Project"
     btn_class: "btn--primary"
